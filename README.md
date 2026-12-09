@@ -17,15 +17,24 @@
 ## 🚀 Latest launch — WaveMascot
 
 <p align="center">
-  <a href="https://github.com/Marescaa/wavemascot"><img src="assets/wavemascot-demo.gif" width="720" alt="Wave asking for permission on the desktop, and the same request approved from Telegram"/></a>
+  <a href="https://github.com/Marescaa/wavemascot"><img src="assets/wavemascot-island.gif" width="720" alt="The Dynamic Island for Claude Code: three sessions, a permission request answered with Allow, and a task-done notice"/></a>
 </p>
 
-**[Wave](https://github.com/Marescaa/wavemascot)** is a pixel-art desktop mascot for **Windows and macOS** that tells you when **Claude Code** finishes, needs permission or hits its usage limit — and lets you **allow or deny** right from the mascot, or from your phone via **Telegram** when you're away.
+**[WaveMascot](https://github.com/Marescaa/wavemascot)** is **the Dynamic Island for Claude Code** — for **Windows and macOS**. All your sessions live in a glass pill at the top of your screen: how much time is left, **Allow or Deny** when Claude asks for permission, and a heads-up when it's done. Plus **Wave**, a pixel-art mascot that goes looking for you, and **Telegram** alerts for when you're away.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="assets/wm-isla-abierta.png" alt="The island open with three sessions, progress bars and usage"/><br/><sub><b>Every session</b> · progress, tokens, time left</sub></td>
+    <td align="center" width="33%"><img src="assets/wm-isla-permiso.png" alt="The island asking for permission with Deny and Allow buttons"/><br/><sub><b>Allow or Deny</b> from the island</sub></td>
+    <td align="center" width="33%"><img src="assets/wm-isla-aviso.png" alt="The island saying a chat is done, with its duration and project"/><br/><sub><b>Done alerts</b> with chat and project</sub></td>
+  </tr>
+</table>
 
 - Hooks into Claude Code's event system; never blocks or slows down the CLI
-- Context-aware notices (chat, project, duration, one-line summary) with multi-session queueing and multi-monitor support
-- Four visual styles, outfits, custom sprites and sounds · companion mode · English, Spanish & Portuguese
-- Shipped with installers for Windows and macOS (Apple Silicon & Intel) and automatic updates on Windows
+- **Dynamic Island** with live time-left estimates, token usage, sub-agents and one-click jump to each session's terminal; drag it to any edge of any monitor
+- Approve permissions from the island, the mascot's card or your phone via **Telegram** — whichever you answer first wins
+- Five visual styles, outfits, custom sprites and sounds · companion mode · English, Spanish & Portuguese
+- Installers for Windows and macOS (Apple Silicon & Intel), automatic updates on Windows
 
 <p align="center">
   <a href="https://github.com/Marescaa/wavemascot/releases/latest/download/WaveMascot-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows-0A66C2?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"/></a>
@@ -63,7 +72,7 @@ I'm an advanced **Physics** and **Data Science** student at the **University of 
 
 - 🔬 **2+ years as a Data Analyst** in a UBA physics lab — building data-cleaning pipelines, automated statistical reporting and model validation for research teams.
 - 📊 Comfortable across the analytics stack: **Python, SQL, BigQuery, Power BI** and ETL workflows.
-- 🛠️ Recently shipped **[WaveMascot](https://github.com/Marescaa/wavemascot)**, a cross-platform desktop companion for Claude Code (Python + PyQt6), from code to Windows/macOS installers and versioned releases.
+- 🛠️ Recently shipped **[WaveMascot](https://github.com/Marescaa/wavemascot)**, the Dynamic Island for Claude Code (Python + PyQt6) — a glass pill with live sessions, Allow/Deny and Telegram alerts — from code to Windows/macOS installers and versioned releases.
 - 🤖 Exploring **LLM tooling** (RAG, MCP, Claude API, agent hooks) and workflow automation with **n8n**.
 - 🎯 Looking for **Data Analyst, Business Intelligence or Junior Data Scientist** roles.
 
